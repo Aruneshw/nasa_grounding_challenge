@@ -23,13 +23,19 @@ bash start-lunarlab.sh
 
 The launcher installs from `package-lock.json` when needed, builds if `dist/` is absent, checks readiness, and opens `http://127.0.0.1:4173`. It tries ports 4173–4193, reuses only a healthy instance from this project directory, and Ctrl+C closes only its own server. `--no-open` suppresses the browser; `--build` rebuilds changed source. PowerShell equivalents: `-NoOpen -Build`.
 
-The SSD filesystem here does not allow dependency symlinks. `.npmrc` disables bin links; scripts invoke Node entry points directly.
+The SSD filesystem here does not allow dependency symlinks, so no `node_modules/.bin` is created. Every npm script invokes the Node entry point directly (`node node_modules/vite/bin/vite.js …`) instead of relying on bin links.
 
 ```bash
 npm ci --no-audit --no-fund
 npm run build
-npm start -- --no-open
+npm run start:desktop -- --no-open
 ```
+
+## Deploy (container / PaaS)
+
+`npm start` runs `scripts/serve.mjs`, a production static server for `dist/`. It binds `0.0.0.0:$PORT` (default 8080), accepts any `Host` header (safe behind a reverse proxy), serves hashed `/assets/*` as immutable, and exposes `/healthz`. It is distinct from `scripts/launch.mjs`, the loopback-only desktop launcher behind `npm run start:desktop` and the `Start-LunarLab` / `start-lunarlab.sh` scripts.
+
+`npm run build` produces a bundle from `vite` alone, so it also works when the host installs with `npm ci --omit=dev` (Vite is a runtime dependency for this reason). `npm run typecheck` / `npm run build:full` add the TypeScript check and require the dev dependencies.
 
 `dist/` is a standalone offline browser bundle; dependencies are needed for development/rebuilding. Keep launchers and `scripts/launch.mjs` with it. Browser `file://` is not supported because module workers require the local HTTP origin.
 
