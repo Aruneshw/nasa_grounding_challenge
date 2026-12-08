@@ -39,6 +39,18 @@ npm run start:desktop -- --no-open
 
 `dist/` is a standalone offline browser bundle; dependencies are needed for development/rebuilding. Keep launchers and `scripts/launch.mjs` with it. Browser `file://` is not supported because module workers require the local HTTP origin.
 
+## Inspecting and testing a component
+
+Click any part in the Component tree; the right-hand **Component inspector** explains it.
+
+- **Guided / Expert** toggle in the inspector header. Guided (default) adds plain-language help and hides long evidence text; Expert shows the raw view.
+- The **selection card** says what the part is, what its electrical role is in this model, what the model cannot tell you, and what to try next.
+- The **breadcrumb** (`In suit › glove › wrist › bearing`) navigates up the assembly without hunting in the tree.
+- **Test this component** runs five instant checks against the current network: continuity to a fixed reference, the current a 1 V test would drive, the R·C settling time, the best case with every contact closed, and which contacts are open. Values show as Ω/pF/s, not raw SI exponents.
+- **Run full model** solves the whole suit with the current inputs; the results appear under Experiment results.
+
+The instant checks read the network **as configured** — scheduled events are not applied, capacitors are open at DC, and every resistance is an assumption. They describe the model, not a bench measurement. `npm run test:inspector` covers the guided card, the bench, the breadcrumb, the mode toggle and unmapped parts.
+
 ## What opens
 
 | Package | Included capability |

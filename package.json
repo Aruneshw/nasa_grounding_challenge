@@ -16,6 +16,7 @@
     "test:advanced": "node tests/advanced-workflow.mjs",
     "test:interaction": "node tests/interaction.mjs",
     "test:launcher": "node tests/launcher.mjs",
+    "test:inspector": "node tests/inspector-guide.mjs",
     "demo:bundle": "node --import tsx scripts/bundle-demo.ts"
   },
   "dependencies": {
