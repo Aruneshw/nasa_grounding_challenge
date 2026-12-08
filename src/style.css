@@ -83,3 +83,4 @@ footer{grid-column:1/-1;display:flex;align-items:center;gap:15px;padding:0 14px;
 .breadcrumb{mask-image:linear-gradient(90deg,#000 82%,transparent)}
 .inspector.expert .guide-card{display:none}
 @media(max-width:900px){.inspector-scroll>.guide-card,.inspector-scroll>.breadcrumb,.inspector-scroll>.selection-heading,.inspector-scroll>.glossary{grid-column:1/-1}}
+@media(max-width:900px){.inspector-scroll>.test-bench,.inspector-scroll>.patch-readout{grid-column:1/-1}}
