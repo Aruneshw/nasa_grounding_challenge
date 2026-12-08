@@ -1,0 +1,12 @@
+PASS Apollo package → ball 03 → source evidence
+PASS Modify one inner contact resistance
+PASS Instance-local surface annotation
+PASS Typed collector → preview → inactive module → port → governing resistor
+PASS Baseline / modified comparison and three exports
+PASS Export, reopen, reproduce exact solver results
+PASS Section, explosion, transparency, isolation, visibility, orthographic, overlays and playback
+PASS Identical fasteners: independent notes across save / reload
+PASS CPU fallback without 3D
+PASS Missing optional suit asset remains honest reference-only
+PASS Offline demo and CPU worker run
+PASS Responsive layout without horizontal page overflow

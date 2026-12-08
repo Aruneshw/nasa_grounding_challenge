@@ -1,0 +1,53 @@
+TAP version 13
+# {"comparison":[{"name":"A · No mitigation","metrics":{"preTouch":-41667.066666666666,"peak":0.00041667066666666665,"peakAt":5,"peakBranch":"touch","firstCrossing":null,"staysBelow":null,"chargeBalanceError":0,"energyResidual":-0.023356203520142123}},{"name":"B · Frame tether","metrics":{"preTouch":-38178.66666666667,"peak":0.000500004,"peakAt":2,"peakBranch":"tether","firstCrossing":null,"staysBelow":null,"chargeBalanceError":1.3552527156068805e-19,"energyResidual":-0.06562697383420185}},{"name":"C · Bus + resistor","metrics":{"preTouch":-0.031553456788969925,"peak":0.005,"peakAt":0,"peakBranch":"bond-frame","firstCrossing":2.8099999999999827,"staysBelow":2.8099999999999827,"chargeBalanceError":1.4840017235895342e-18,"energyResidual":-0.027929527241766963}},{"name":"D · Bus + capacitor + resistor","metrics":{"preTouch":-622.497500693541,"peak":0.005,"peakAt":0,"peakBranch":"bond-frame","firstCrossing":4.429999999999948,"staysBelow":4.429999999999948,"chargeBalanceError":-1.3213713977167085e-19,"energyResidual":-0.1631283718559581}}],"matchedVoltage":[{"name":"A · No mitigation","preTouch":-41667.066666666666},{"name":"B · Frame tether","preTouch":-38178.66666666667},{"name":"C · Bus + resistor","preTouch":-0.03470877344170731},{"name":"D · Bus + capacitor + resistor","preTouch":-4155.154513581466}]}
+# Subtest: closed two-body RC: independent exponential, charge sharing, conservation and step convergence
+ok 1 - closed two-body RC: independent exponential, charge sharing, conservation and step convergence
+  ---
+  duration_ms: 25.114471
+  type: 'test'
+  ...
+# Subtest: single capacitance discharge against symmetric floating partner has analytic effective C
+ok 2 - single capacitance discharge against symmetric floating partner has analytic effective C
+  ---
+  duration_ms: 4.326702
+  type: 'test'
+  ...
+# Subtest: isolated patch keeps signed charge; finite switch has exact pre/post bounded current
+ok 3 - isolated patch keeps signed charge; finite switch has exact pre/post bounded current
+  ---
+  duration_ms: 7.141659
+  type: 'test'
+  ...
+# Subtest: mutual capacitance charge initialisation and approach preserve node charge
+ok 4 - mutual capacitance charge initialisation and approach preserve node charge
+  ---
+  duration_ms: 7.797817
+  type: 'test'
+  ...
+# Subtest: malformed imports, unsupported components, ideal shorts and invalid event targets fail closed
+ok 5 - malformed imports, unsupported components, ideal shorts and invalid event targets fail closed
+  ---
+  duration_ms: 1.903577
+  type: 'test'
+  ...
+# Subtest: formula units, missing values, threshold time and polarity ambiguity
+ok 6 - formula units, missing values, threshold time and polarity ambiguity
+  ---
+  duration_ms: 0.481376
+  type: 'test'
+  ...
+# Subtest: deterministic compile and repeated real A/B/C/D; capacitor not predetermined winner
+ok 7 - deterministic compile and repeated real A/B/C/D; capacitor not predetermined winner
+  ---
+  duration_ms: 154.126363
+  type: 'test'
+  ...
+1..7
+# tests 7
+# suites 0
+# pass 7
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 343.736046

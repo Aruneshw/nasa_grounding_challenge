@@ -1,0 +1,11 @@
+import {writeFileSync} from 'node:fs';
+import {newProject} from '../src/model';
+import {simulate} from '../src/physics';
+import {csv} from '../src/export';
+const p=newProject();
+p.runs.baseline=simulate(p.baseline);
+p.network.edges.find(e=>e.id==='ball-03-inner')!.open=true;
+p.runs.modified=simulate(p.network);
+writeFileSync('public/demo/surface-charge-v2.json',JSON.stringify(p));
+writeFileSync('public/demo/surface-charge-v2.csv',csv(p.runs.baseline));
+console.log({baseline:p.runs.baseline.residual,modified:p.runs.modified.residual});

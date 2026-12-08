@@ -1,0 +1,2 @@
+PASS assembled default, knee context, section, 10 explode cycles, rapid selection and electrical invariance
+screenshots: test-results/inspection-A..D.png

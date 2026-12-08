@@ -1,0 +1,11 @@
+import {mkdirSync,writeFileSync} from 'node:fs';
+import {newProject,packages,partsFor} from '../src/model';
+import {simulate} from '../src/physics';
+import {report} from '../src/export';
+mkdirSync('public/packages',{recursive:true});mkdirSync('public/demo',{recursive:true});
+for(const p of packages)writeFileSync(`public/packages/${p.id}.json`,JSON.stringify({...p,parts:partsFor(p.id)},null,2));
+writeFileSync('public/packages/registry.json',JSON.stringify(packages,null,2));
+const p=newProject();p.runs.baseline=simulate(p.baseline);p.network.edges.find(e=>e.id==='ball-03-inner')!.open=true;p.changes.push('Only ball-03-inner opened; all parallel paths retained.');p.runs.modified=simulate(p.network);
+writeFileSync('public/demo/one-ball-open.json',JSON.stringify(p));
+writeFileSync('public/demo/experiment.md',report(p));
+console.log(JSON.stringify({baseline:p.runs.baseline.residual,modified:p.runs.modified.residual,delta:p.runs.modified.residual-p.runs.baseline.residual}));

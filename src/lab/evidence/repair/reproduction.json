@@ -1,0 +1,21 @@
+{
+  "entry": "http://127.0.0.1:4173/lab.html",
+  "pins": 0,
+  "physical": 0,
+  "rotate": 0,
+  "added": {
+    "id": "part-2a8a374f",
+    "kind": "capacitor",
+    "a": "part-2a8a374f-a",
+    "b": "part-2a8a374f-b",
+    "value": 1e-9,
+    "open": false,
+    "evidence": {
+      "type": "illustrative",
+      "source": "Team-editable synthetic screening input; not measured lunar data",
+      "conditions": "Lumped linear RC; vacuum/dust effects not resolved",
+      "uncertainty": "Unknown; use bounded sweeps"
+    }
+  },
+  "failure": "Added capacitor has no distinct pin targets, body placement or rotation; no physical/schematic shared-graph view. Scene uses low-quality buildExterior(...,0)."
+}

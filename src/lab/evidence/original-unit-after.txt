@@ -1,0 +1,112 @@
+
+> lunar-suit-charge-lab@1.0.0 test
+> node --import tsx --test tests/*.test.ts
+
+TAP version 13
+# Subtest: glTF mapping preserves instances, hierarchy and shared definitions
+ok 1 - glTF mapping preserves instances, hierarchy and shared definitions
+  ---
+  duration_ms: 1.518421
+  type: 'test'
+  ...
+# Subtest: asset import rejects external downloads, unsupported versions and cyclic hierarchies
+ok 2 - asset import rejects external downloads, unsupported versions and cyclic hierarchies
+  ---
+  duration_ms: 0.755276
+  type: 'test'
+  ...
+# Subtest: module templates retain external endpoints and remap every local identity
+ok 3 - module templates retain external endpoints and remap every local identity
+  ---
+  duration_ms: 2.491436
+  type: 'test'
+  ...
+# {"benchmark":"RC","maxErrorV":9.204265539148764,"dt":0.0001,"finalErrorV":-0.8433314925042623,"halfStepFinalErrorV":-0.4216042834630116}
+# {"benchmark":"one ball open","baselineResidualV":-1288.1780874851786,"modifiedResidualV":-1440.4873471727224,"deltaV":-152.30925968754377}
+# Subtest: RC: 20.02 µC, 100.1 µA, tau .2 s; curve and smaller-step convergence
+ok 4 - RC: 20.02 µC, 100.1 µA, tau .2 s; curve and smaller-step convergence
+  ---
+  duration_ms: 176.680041
+  type: 'test'
+  ...
+# Subtest: isolated patch preserves its charge exactly
+ok 5 - isolated patch preserves its charge exactly
+  ---
+  duration_ms: 37.951109
+  type: 'test'
+  ...
+# Subtest: floating capacitors conserve charge and reach weighted common potential
+ok 6 - floating capacitors conserve charge and reach weighted common potential
+  ---
+  duration_ms: 45.837533
+  type: 'test'
+  ...
+# Subtest: one bearing interface opens only its branch; other eleven remain; full wrist with alternate path
+ok 7 - one bearing interface opens only its branch; other eleven remain; full wrist with alternate path
+  ---
+  duration_ms: 267.043261
+  type: 'test'
+  ...
+# Subtest: event alignment: exact pre/post state at non-grid contact and charge time
+ok 8 - event alignment: exact pre/post state at non-grid contact and charge time
+  ---
+  duration_ms: 1.059029
+  type: 'test'
+  ...
+# Subtest: 200 pF segmented suit bonded reproduces single-node RC and no frame-rate dependency
+ok 9 - 200 pF segmented suit bonded reproduces single-node RC and no frame-rate dependency
+  ---
+  duration_ms: 197.285101
+  type: 'test'
+  ...
+# Subtest: mutual capacitance charge conservation and charge injection use full capacitance matrix
+ok 10 - mutual capacitance charge conservation and charge injection use full capacitance matrix
+  ---
+  duration_ms: 40.205185
+  type: 'test'
+  ...
+# Subtest: invalid units/endpoints and tolerance supplier fail with component ID
+ok 11 - invalid units/endpoints and tolerance supplier fail with component ID
+  ---
+  duration_ms: 0.635221
+  type: 'test'
+  ...
+# Subtest: instance annotations persist separately from identical part definitions
+ok 12 - instance annotations persist separately from identical part definitions
+  ---
+  duration_ms: 2.722045
+  type: 'test'
+  ...
+# Subtest: commands: inactive module, SI resistor, explicit wrist contacts, non-loading sensor; no evaluation
+ok 13 - commands: inactive module, SI resistor, explicit wrist contacts, non-loading sensor; no evaluation
+  ---
+  duration_ms: 2.191518
+  type: 'test'
+  ...
+# Subtest: project roundtrip reproduces full run, CSV contains every branch and units
+ok 14 - project roundtrip reproduces full run, CSV contains every branch and units
+  ---
+  duration_ms: 1733.991097
+  type: 'test'
+  ...
+# Subtest: surface event charge, area, density and exported time series agree
+ok 15 - surface event charge, area, density and exported time series agree
+  ---
+  duration_ms: 1323.916047
+  type: 'test'
+  ...
+# Subtest: surface scenario single bearing edit leaves every other branch intact
+ok 16 - surface scenario single bearing edit leaves every other branch intact
+  ---
+  duration_ms: 707.69033
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2737.721919

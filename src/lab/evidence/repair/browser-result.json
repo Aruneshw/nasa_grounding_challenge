@@ -1,0 +1,34 @@
+{
+  "checks": [
+    "mouse palette drag and five pin-to-pin wires",
+    "copy rehomes private pins without duplicating original wires",
+    "wire probe/resistance, right-angle waypoint, reconnect, delete, undo and mouse pin drag",
+    "move after wiring, rotate, connections follow",
+    "same graph, independent schematic placement",
+    "undo/redo",
+    "screen-to-canvas move, insertion and bend at non-unit zoom",
+    "finite switch trace and animated direction at shared cursor",
+    "reopened branch stops flow",
+    "stale traces do not animate",
+    "generated SPICE download invoked for static C scenario",
+    "v2 reload restores editable inputs and marks the edited saved run stale",
+    "Chromium touch palette drag, pin taps and pin-to-pin touch drag",
+    "actual Viewport knee geometry, mapped joint, section plane",
+    "real A/B/C/D worker comparison",
+    "matched voltage reinitialises bus/suit independently and changes the D result",
+    "formula solve and explicitly labelled resistive template",
+    "bounded two-run parameter sweep",
+    "realistic fault event seeded behind Research",
+    "tablet responsive layout, local canvas scroll only",
+    "mobile responsive layout, local canvas scroll only",
+    "v1 read fallback preserved while v2 save is written"
+  ],
+  "errors": [],
+  "passed": true,
+  "touch": "Chromium emulation; physical device not tested",
+  "blocked": [
+    "native ngspice execution",
+    "physical touchscreen",
+    "Windows/RTX rendering"
+  ]
+}

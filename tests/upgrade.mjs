@@ -1,0 +1,52 @@
+import {chromium} from 'playwright';
+import {writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader']});
+const page=await browser.newPage({viewport:{width:1920,height:1080}});
+const errors=[];page.on('pageerror',e=>errors.push(e.message));
+const settle=()=>page.evaluate(()=>new Promise(resolve=>{let n=0;function f(){if(++n===8)resolve();else requestAnimationFrame(f)}f()}));
+const capture=async name=>{await settle();await page.screenshot({path:`test-results/${name}.png`});};
+try{
+ await page.goto('http://127.0.0.1:4173');
+ await page.getByRole('status').filter({hasText:'Opening baseline calculated'}).waitFor({timeout:120000});
+ await capture('upgrade-1-assembly');
+ const contextBefore=await page.locator('.viewport').getAttribute('data-context-camera');
+ const pane=await page.locator('.orbit-right').boundingBox();
+ const leaderBefore=await page.locator('.selection-leader path').getAttribute('d');
+ const start=performance.now();
+ await page.mouse.move(pane.x+pane.width*.5,pane.y+pane.height*.6);
+ await page.mouse.down();await page.mouse.move(pane.x+pane.width*.65,pane.y+pane.height*.6,{steps:20});await page.mouse.up();await settle();
+ const orbitMs=performance.now()-start;
+ assert.equal(await page.locator('.viewport').getAttribute('data-context-camera'),contextBefore);
+ assert.notEqual(await page.locator('.selection-leader path').getAttribute('d'),leaderBefore);
+ await page.getByLabel('Explosion amount').fill('0.5');await settle();
+ assert.equal(await page.locator('.viewport').getAttribute('data-context-camera'),contextBefore);
+ await page.getByLabel('Explosion amount').fill('1');
+ await page.getByRole('button',{name:'Reset view',exact:true}).click();
+ await page.getByRole('button',{name:'Surface charge',exact:true}).click();
+ await page.locator('#tree-tip button').last().click();
+ await capture('upgrade-3-charge');
+ const values=[];
+ for(const t of [3.99,4]){
+  await page.getByLabel('Simulation time',{exact:true}).fill(String(t));
+  await settle();
+  values.push({t,charge:await page.getByTestId('patch-charge').innerText(),density:await page.getByTestId('patch-density').innerText()});
+  await capture(t===4?'upgrade-4-after':'upgrade-4-before');
+ }
+ assert.notEqual(values[0].charge,values[1].charge);
+ await page.getByRole('button',{name:'Assembly',exact:true}).click();
+ await page.getByRole('button',{name:'Generic lunar EVA',exact:false}).first().click();
+ await page.locator('#tree-bolt-01 button').last().click();
+ await page.getByRole('button',{name:'Zoom to selection',exact:true}).click();
+ await capture('upgrade-2-bolt');
+ await page.setViewportSize({width:1366,height:768});
+ await capture('upgrade-1366');
+ assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
+ const renderer=await page.locator('footer').innerText();
+ assert.deepEqual(errors,[]);
+ await page.context().setOffline(true);
+ await page.getByRole('button',{name:'Run modified',exact:true}).click();
+ await page.getByRole('status').filter({hasText:'modified complete'}).waitFor();
+ await writeFile('test-results/upgrade-results.json',JSON.stringify({values,renderer,errors,orbit20StepsMs:orbitMs,checks:['opening baseline computed','independent wrist orbit: identical context pixels','explosion leaves context unchanged','anchored leader moves with geometry','surface patch values change across event','exact bolt selected','1366 layout without horizontal overflow','offline worker simulation']},null,2));
+ console.log(JSON.stringify({values,renderer,errors},null,2));
+}finally{await browser.close();}

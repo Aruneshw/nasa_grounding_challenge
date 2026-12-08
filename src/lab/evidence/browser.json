@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "glove mapping",
+    "worker run",
+    "time cursor and overlay",
+    "manual wire and undo",
+    "formula candidate copy",
+    "real A/B/C/D",
+    "separate storage",
+    "scenario creation and restore",
+    "phone overflow",
+    "disabled worker"
+  ],
+  "errors": []
+}

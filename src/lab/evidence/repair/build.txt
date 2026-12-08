@@ -1,0 +1,26 @@
+
+> lunar-suit-charge-lab@1.0.0 build
+> node node_modules/typescript/bin/tsc --noEmit && node node_modules/vite/bin/vite.js build
+
+vite v6.1.0 building for production...
+transforming...
+✓ 63 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                     0.59 kB │ gzip:   0.32 kB
+dist/lab.html                       0.59 kB │ gzip:   0.33 kB
+dist/assets/worker-CfrS3oqA.js      5.65 kB
+dist/assets/worker-RRwfEC3O.js     12.61 kB
+dist/assets/lab-NBXkk_34.css       10.98 kB │ gzip:   2.83 kB
+dist/assets/main-sZT26h_P.css      18.53 kB │ gzip:   4.84 kB
+dist/assets/main-CCrA2ieC.js       62.35 kB │ gzip:  20.03 kB
+dist/assets/lab-DjbsBc-i.js        72.76 kB │ gzip:  24.67 kB
+dist/assets/Viewport-xMBsqVdi.js   76.77 kB │ gzip:  27.24 kB
+dist/assets/react-cZ6JbXdB.js     184.15 kB │ gzip:  58.12 kB
+dist/assets/three-B_1FK97k.js     628.63 kB │ gzip: 162.01 kB
+
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1.25s

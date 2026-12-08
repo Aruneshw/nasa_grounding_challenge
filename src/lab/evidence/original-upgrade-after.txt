@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "t": 3.99,
+      "charge": "-3.834e-9 C",
+      "density": "-2.5559 µC/m²"
+    },
+    {
+      "t": 4,
+      "charge": "-3.384e-8 C",
+      "density": "-22.5616 µC/m²"
+    }
+  ],
+  "renderer": "Opened Generic lunar EVA\nANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)\nOffline · CPU solver",
+  "errors": []
+}

@@ -1,0 +1,41 @@
+import {chromium} from 'playwright';
+import assert from 'node:assert/strict';
+import {writeFile} from 'node:fs/promises';
+const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader']});
+const page=await browser.newPage({viewport:{width:1920,height:1080}});
+const checks=[];
+try{
+ await page.goto('http://127.0.0.1:4173');
+ await page.getByRole('button',{name:'Generic lunar EVA',exact:false}).first().click();
+ await page.locator('#tree-bolt-01 button').last().click();
+ await page.getByRole('button',{name:'Isolate',exact:true}).click();
+ // Allow damped camera motion to settle by waiting for actual animation frames, not a solver delay.
+ await page.evaluate(()=>new Promise(resolve=>{let n=0;function tick(){if(++n===90)resolve(true);else requestAnimationFrame(tick);}tick();}));
+ const box=await page.locator('canvas').boundingBox();
+ const boltPoint=(await page.locator('.viewport').getAttribute('data-detail-points')).split('|').find(s=>s.startsWith('bolt-01:')).split(':').map(Number);
+ const bx=boltPoint[1],by=boltPoint[2];
+ await page.getByLabel('Surface note').fill('Picked exact fastener surface');
+ await page.getByRole('button',{name:'Pin surface',exact:false}).click();
+ await page.mouse.click(bx,by);
+ await page.getByText('Picked exact fastener surface',{exact:true}).waitFor();
+ assert.ok((await page.locator('.selection-heading').innerText()).includes('Mounting bolt 01'));
+ checks.push('Raycast click on isolated fastener, exact-instance surface note, tree selection sync');
+ await page.getByRole('button',{name:'Measure',exact:false}).first().click();
+ await page.mouse.click(bx-6,by);
+ await page.getByRole('status').filter({hasText:'First point set'}).waitFor();
+ await page.mouse.click(bx+6,by);
+ await page.getByRole('status').filter({hasText:'mm · modeled geometry'}).waitFor();
+ checks.push('Two physical picks produce known-scale modeled distance');
+ await page.getByRole('button',{name:'Measure',exact:false}).first().click();
+ await page.getByRole('button',{name:'Explode',exact:false}).click();
+ await page.getByRole('button',{name:'Explode',exact:false}).click();
+ assert.equal(await page.getByText('Picked exact fastener surface',{exact:true}).count(),1);
+ checks.push('Annotation retained after reassembly and explosion');
+ const renderer=await page.locator('footer').innerText();
+ const canvas=page.locator('canvas');
+ await canvas.evaluate(c=>{const gl=c.getContext('webgl2');gl.getExtension('WEBGL_lose_context').loseContext();});
+ await page.getByText('Graphics context lost. CPU solver and 2D contacts remain available.',{exact:true}).waitFor();
+ await page.getByRole('button',{name:'Run modified',exact:true}).click();await page.getByRole('status').filter({hasText:'modified complete'}).waitFor();
+ checks.push('Actual WebGL context loss preserves solver, tree and 2D fallback');
+ await writeFile('test-results/interaction-results.json',JSON.stringify({checks,renderer},null,2));console.log(checks.map(x=>'PASS '+x).join('\n'));
+}finally{await browser.close();}

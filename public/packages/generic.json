@@ -1,0 +1,398 @@
+{
+  "id": "generic",
+  "name": "Generic lunar EVA",
+  "version": "1.0",
+  "variant": "Editable engineering demonstrator",
+  "environment": "Lunar south pole, prescribed currents",
+  "capabilities": [
+    "exterior available",
+    "runnable electrical model"
+  ],
+  "source": "Local procedural geometry",
+  "description": "Illustrative full suit and two independent fastener instances. No flight-hardware attribution.",
+  "terms": "Project-original geometry; MIT",
+  "parts": [
+    {
+      "id": "suit",
+      "definition": "suit",
+      "name": "Generic lunar EVA suit",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "kind": "assembly",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "torso",
+      "definition": "torso",
+      "name": "Pressure suit",
+      "parent": "suit",
+      "position": [
+        0,
+        1.23,
+        0
+      ],
+      "shape": "body",
+      "size": [
+        0.48,
+        0.62,
+        0.3
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "helmet",
+      "definition": "helmet",
+      "name": "Helmet / visor",
+      "parent": "suit",
+      "position": [
+        0,
+        1.79,
+        0
+      ],
+      "shape": "helmet",
+      "size": [
+        0.26,
+        0.27,
+        0.24
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "backpack",
+      "definition": "backpack",
+      "name": "Life-support backpack",
+      "parent": "suit",
+      "position": [
+        0,
+        1.32,
+        -0.28
+      ],
+      "shape": "box",
+      "size": [
+        0.48,
+        0.64,
+        0.24
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "left-arm",
+      "definition": "left-arm",
+      "name": "Left arm",
+      "parent": "suit",
+      "position": [
+        0.36,
+        1.22,
+        0
+      ],
+      "shape": "limb",
+      "size": [
+        0.12,
+        0.56,
+        0.12
+      ],
+      "node": "cuff",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "left-leg",
+      "definition": "left-leg",
+      "name": "Left leg",
+      "parent": "suit",
+      "position": [
+        0.17279999999999998,
+        0.55,
+        0
+      ],
+      "shape": "limb",
+      "size": [
+        0.14,
+        0.66,
+        0.14
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "left-boot",
+      "definition": "left-boot",
+      "name": "Left boot",
+      "parent": "suit",
+      "position": [
+        0.17279999999999998,
+        0.16,
+        0.08
+      ],
+      "shape": "boot",
+      "size": [
+        0.27,
+        0.24,
+        0.43
+      ],
+      "node": "boot",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "heel",
+      "definition": "heel",
+      "name": "Boot heel patch",
+      "parent": "left-boot",
+      "position": [
+        0.17,
+        0.13,
+        -0.11
+      ],
+      "shape": "patch",
+      "size": [
+        0.07,
+        0.04,
+        0.03
+      ],
+      "node": "boot",
+      "kind": "patch",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "right-arm",
+      "definition": "right-arm",
+      "name": "Right arm",
+      "parent": "suit",
+      "position": [
+        -0.36,
+        1.22,
+        0
+      ],
+      "shape": "limb",
+      "size": [
+        0.12,
+        0.56,
+        0.12
+      ],
+      "node": "cuff",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "right-leg",
+      "definition": "right-leg",
+      "name": "Right leg",
+      "parent": "suit",
+      "position": [
+        -0.17279999999999998,
+        0.55,
+        0
+      ],
+      "shape": "limb",
+      "size": [
+        0.14,
+        0.66,
+        0.14
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "right-boot",
+      "definition": "right-boot",
+      "name": "Right boot",
+      "parent": "suit",
+      "position": [
+        -0.17279999999999998,
+        0.16,
+        0.08
+      ],
+      "shape": "boot",
+      "size": [
+        0.27,
+        0.24,
+        0.43
+      ],
+      "node": "boot",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "left-glove",
+      "definition": "left-glove",
+      "name": "Left EVA glove",
+      "parent": "suit",
+      "position": [
+        0.4,
+        0.83,
+        0.02
+      ],
+      "node": "glove",
+      "kind": "assembly",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "glove",
+      "definition": "glove",
+      "name": "Glove assembly",
+      "parent": "left-glove",
+      "position": [
+        0.41,
+        0.77,
+        0.02
+      ],
+      "shape": "glove",
+      "size": [
+        0.11,
+        0.19,
+        0.07
+      ],
+      "node": "glove",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "tip",
+      "definition": "tip",
+      "name": "Glove fingertip patch",
+      "parent": "glove",
+      "position": [
+        0.44,
+        0.62,
+        0.05
+      ],
+      "shape": "patch",
+      "size": [
+        0.035,
+        0.045,
+        0.03
+      ],
+      "node": "tip",
+      "kind": "patch",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "wrist",
+      "definition": "wrist",
+      "name": "Generic engineering cuff",
+      "parent": "left-glove",
+      "position": [
+        0.4,
+        0.94,
+        0
+      ],
+      "shape": "ring",
+      "size": [
+        0.08,
+        0.012,
+        0.04
+      ],
+      "node": "cuff",
+      "kind": "assembly",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "bolt-01",
+      "definition": "M6-demo-bolt",
+      "name": "Mounting bolt 01",
+      "parent": "wrist",
+      "position": [
+        0.47,
+        0.95,
+        0.04
+      ],
+      "shape": "bolt",
+      "size": [
+        0.012,
+        0.025,
+        0.012
+      ],
+      "node": "cuff",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "bolt-02",
+      "definition": "M6-demo-bolt",
+      "name": "Mounting bolt 02",
+      "parent": "wrist",
+      "position": [
+        0.47,
+        0.95,
+        -0.04
+      ],
+      "shape": "bolt",
+      "size": [
+        0.012,
+        0.025,
+        0.012
+      ],
+      "node": "cuff",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    },
+    {
+      "id": "right-glove",
+      "definition": "right-glove",
+      "name": "Right glove",
+      "parent": "suit",
+      "position": [
+        -0.4,
+        0.77,
+        0.02
+      ],
+      "shape": "glove",
+      "size": [
+        0.11,
+        0.19,
+        0.07
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": true
+    }
+  ]
+}

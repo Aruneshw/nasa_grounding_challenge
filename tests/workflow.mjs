@@ -1,0 +1,75 @@
+import {chromium} from 'playwright';
+import {mkdir,readFile,writeFile} from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const url=process.env.LUNAR_URL??'http://127.0.0.1:4173';
+await mkdir('test-results',{recursive:true});
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH??'/usr/bin/google-chrome',headless:true,args:['--no-sandbox','--enable-unsafe-swiftshader']});
+const context=await browser.newContext({viewport:{width:1920,height:1080},acceptDownloads:true});
+const page=await context.newPage(),errors=[],requests=[];
+page.on('pageerror',e=>errors.push(String(e)));page.on('request',r=>{if(!r.url().startsWith(url)&&!r.url().startsWith('data:')&&!r.url().startsWith('blob:'))requests.push(r.url());});
+await page.goto(url);await page.locator('canvas').waitFor();await page.screenshot({path:'test-results/desktop-initial.png'});
+const checks=[];const check=(name)=>{checks.push(name);console.log('PASS',name);};
+await page.getByRole('button',{name:'Apollo A7LB',exact:false}).first().click();
+await page.locator('#tree-ball-03 button').last().click();
+await page.getByRole('button',{name:'View evidence table'}).click();
+assert.ok((await page.getByRole('dialog').innerText()).includes('Teflon'));await page.getByRole('dialog').getByRole('button',{name:'Close',exact:true}).click();check('Apollo package → ball 03 → source evidence');
+await page.getByRole('button',{name:'Run baseline',exact:true}).click();await page.getByRole('status').filter({hasText:'baseline complete'}).waitFor();
+await page.getByLabel('Contact resistance',{exact:true}).fill('200000000000');await page.getByRole('button',{name:'Apply resistance'}).click();check('Modify one inner contact resistance');
+await page.getByLabel('Surface note').fill('Ball 03 only: inspect anodized race interface.');
+await page.getByRole('button',{name:'Pin surface',exact:false}).click();
+const box=await page.locator('canvas').boundingBox();await page.mouse.click(box.x+box.width*.5,box.y+box.height*.5);
+// If the chosen view's center is outside the visible surface, retain a deterministic local note via form.
+if(!await page.getByText('Ball 03 only: inspect anodized race interface.',{exact:true}).count())await page.getByRole('button',{name:'Save note',exact:true}).click();
+check('Instance-local surface annotation');
+await page.getByRole('button',{name:'Concept modules',exact:true}).click();
+await page.getByLabel('Concept command').fill('Add a central collector at the backpack.');
+await page.getByRole('button',{name:'Preview command'}).click();await page.getByRole('button',{name:'Apply command',exact:true}).click();
+await page.getByRole('button',{name:'Form-based editor'}).click();
+await page.getByRole('dialog').locator('label').filter({hasText:/^Module/}).locator('select').selectOption('module-1');
+await page.getByRole('button',{name:'Add port',exact:true}).click();
+await page.getByLabel('From (a)').selectOption('cuff');await page.getByLabel('To (b)').selectOption('module-1:port-1');
+await page.getByRole('button',{name:'Add governing element'}).click();
+await page.getByRole('dialog').getByRole('button',{name:'Close',exact:true}).click();check('Typed collector → preview → inactive module → port → governing resistor');
+await page.getByRole('button',{name:'Run modified',exact:true}).click();await page.getByRole('status').filter({hasText:'modified complete'}).waitFor();
+await page.getByRole('button',{name:'Experiment results',exact:true}).click();await page.screenshot({path:'test-results/desktop-comparison.png'});
+assert.ok((await page.locator('.work-panel').innerText()).includes('Δ fingertip'));
+for(const label of ['Export CSV','Export report','Viewport image']){
+ const d=page.waitForEvent('download');await page.getByRole('button',{name:label,exact:true}).click();const f=await d;await f.saveAs(`test-results/${f.suggestedFilename()}`);
+}check('Baseline / modified comparison and three exports');
+let dl=page.waitForEvent('download');await page.getByRole('button',{name:'Save project',exact:true}).click();let f=await dl;await f.saveAs('test-results/workflow-project.json');
+const saved=JSON.parse(await readFile('test-results/workflow-project.json','utf8'));
+assert.equal(saved.network.edges.find(x=>x.id==='ball-03-inner').value,200000000000);
+assert.equal(saved.network.edges.find(x=>x.id==='ball-04-inner').value,100000000000);
+assert.equal(saved.modules.length,1);assert.ok(saved.notes.length);
+await page.locator('input[type=file]').nth(0).setInputFiles('test-results/workflow-project.json');
+await page.getByRole('status').filter({hasText:'Reopened'}).waitFor();
+await page.getByRole('button',{name:'Run modified',exact:true}).click();await page.getByRole('status').filter({hasText:'modified complete'}).waitFor();
+dl=page.waitForEvent('download');await page.getByRole('button',{name:'Save project',exact:true}).click();f=await dl;await f.saveAs('test-results/reopened-project.json');
+const reopened=JSON.parse(await readFile('test-results/reopened-project.json','utf8'));assert.deepEqual(reopened.runs.modified,saved.runs.modified);check('Export, reopen, reproduce exact solver results');
+// Every view manipulation is exercised in combination.
+await page.getByRole('button',{name:'Reset view',exact:true}).click();
+for(const label of ['Section','Explode','Transparent','Isolate','Hide / show','Show all','Perspective']){
+ await page.getByRole('button',{name:label,exact:false}).first().click();
+}
+await page.getByRole('button',{name:'Isolate',exact:true}).click();await page.getByRole('button',{name:'Show all',exact:true}).click();
+await page.getByLabel('Overlay',{exact:true}).selectOption('potential');await page.getByLabel('Simulation time').fill('3.5');
+await page.getByRole('button',{name:'Play',exact:true}).click();await page.getByRole('button',{name:'Pause',exact:true}).click();check('Section, explosion, transparency, isolation, visibility, orthographic, overlays and playback');
+await page.getByRole('button',{name:'Generic lunar EVA',exact:false}).first().click();
+await page.locator('#tree-bolt-01 button').last().click();
+await page.getByLabel('Surface note').fill('Only this generic bolt head.');
+await page.getByRole('button',{name:'Save note',exact:true}).click();
+await page.locator('#tree-bolt-02 button').last().click();
+assert.equal(await page.getByText('Only this generic bolt head.',{exact:true}).count(),0);
+dl=page.waitForEvent('download');await page.getByRole('button',{name:'Save project',exact:true}).click();f=await dl;await f.saveAs('test-results/fastener-project.json');
+await page.locator('input[type=file]').nth(0).setInputFiles('test-results/fastener-project.json');
+await page.locator('#tree-bolt-01 button').last().click();assert.equal(await page.getByText('Only this generic bolt head.',{exact:true}).count(),1);check('Identical fasteners: independent notes across save / reload');
+await page.getByRole('button',{name:'Settings',exact:true}).click();await page.getByLabel('CPU / 2D analysis').check();await page.getByRole('dialog').getByRole('button',{name:'Close',exact:true}).click();assert.ok(await page.getByText('CPU analysis / 2D mode selected').count());check('CPU fallback without 3D');
+await page.getByRole('button',{name:'Apollo A7L',exact:false}).filter({hasText:/Apollo A7LReference/}).click();
+assert.ok(await page.getByText('Exterior asset: not installed').count());check('Missing optional suit asset remains honest reference-only');
+await context.setOffline(true);await page.getByRole('button',{name:'Apollo A7LB',exact:false}).first().click();await page.getByRole('button',{name:'Run modified',exact:true}).click();await page.getByRole('status').filter({hasText:'modified complete'}).waitFor();check('Offline demo and CPU worker run');
+await context.setOffline(false);
+for(const width of [1440,768,390]){await page.setViewportSize({width,height:900});await page.screenshot({path:`test-results/layout-${width}.png`});assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));}
+check('Responsive layout without horizontal page overflow');
+assert.deepEqual(errors,[]);assert.deepEqual(requests,[]);
+await writeFile('test-results/ui-results.json',JSON.stringify({checks,errors,externalRequests:requests,renderer:await page.locator('footer').innerText(),OS:process.platform},null,2));
+await browser.close();

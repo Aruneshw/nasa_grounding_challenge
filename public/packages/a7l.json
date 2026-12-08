@@ -1,0 +1,14 @@
+{
+  "id": "a7l",
+  "name": "Apollo A7L",
+  "version": "1.0",
+  "variant": "Apollo 11 · Neil Armstrong · A19730040000",
+  "environment": "Lunar surface",
+  "capabilities": [
+    "reference record"
+  ],
+  "source": "https://access.si.edu/object/nasm_A19730040000",
+  "description": "Smithsonian exterior scan reference. Source access returned 403 during research. Asset and redistribution terms not verified; user import supported. Exterior shape cannot establish buried parts or electrical continuity.",
+  "terms": "Unknown for this asset; not bundled",
+  "parts": []
+}

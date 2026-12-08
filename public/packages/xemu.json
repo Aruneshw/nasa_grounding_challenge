@@ -1,0 +1,14 @@
+{
+  "id": "xemu",
+  "name": "xEMU",
+  "version": "1.0",
+  "variant": "Design Verification Test · Suit 2 / SxEMU, 2024",
+  "environment": "Ground thermal-vacuum lunar simulation",
+  "capabilities": [
+    "reference record"
+  ],
+  "source": "https://ntrs.nasa.gov/citations/20240000686",
+  "description": "ICES-2024-75: integrated development test articles and Chamber B testing, not a flown lunar suit. No detailed wrist assembly bundled.",
+  "terms": "Reference link only; no assets bundled",
+  "parts": []
+}

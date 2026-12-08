@@ -1,0 +1,69 @@
+{
+  "reviewed": "2026-12-02",
+  "assets": [
+    {
+      "id": "apollo-wrist",
+      "source": "https://ntrs.nasa.gov/citations/20090015239",
+      "download": "https://ntrs.nasa.gov/api/citations/20090015239/downloads/20090015239.pdf",
+      "document": "JSC-17651, Lunar Dust Effects on Spacesuit Systems",
+      "figures": ["27, printed p.29 / PDF p.36", "30, printed p.33 / PDF p.40"],
+      "variant": "Apollo 16 LMP Charles Duke EV and IV glove bearing investigation; handedness unspecified in modeled evidence",
+      "origin": "Local procedural reconstruction from documented architecture, not original CAD",
+      "units": "m",
+      "scale": "Assumed design space; not calibrated to the photograph",
+      "establishes": ["Suit-side locking ring and glove-side rotation bearing", "Ball bearings and Teflon spacers removed during disassembly", "Anodized aluminum bearing surfaces; interleaved O-ring seals", "Krytox lubrication; race trench approximately 2 mm wide", "Fig.30 ruler calibrated in 1/16 inch; eight sampled balls is not the total bearing count"],
+      "unknown": ["Total flight ball count", "Exact dimensions and tolerances", "Handedness of depicted disassembled hardware", "Contact pressure", "Electrical resistance of each interface", "Layer capacitance and electrical bonding"],
+      "assumed": ["12 local ball instances", "Left-wrist placement on generic carrier", "All reconstructed dimensions", "Electrical network and capacitance distribution"],
+      "usageTerms": "NTRS record: Public Use Permitted. Embedded third-party Smithsonian images may have separate restrictions. No source figures redistributed; generated geometry is original to this project."
+    },
+    {
+      "id": "armstrong-exterior",
+      "source": "https://access.si.edu/object/nasm_A19730040000",
+      "variant": "Apollo 11 Neil Armstrong A7-L",
+      "origin": "Exterior scan reference only; not bundled",
+      "page": "Object A19730040000",
+      "scale": "Unknown until asset import",
+      "units": "Unknown until asset import",
+      "establishes": ["Exterior-visible geometry if the permitted scan is imported"],
+      "unknown": ["Buried fasteners", "Electrical continuity", "Layer thickness", "Redistribution permission for specific downloadable asset"],
+      "usageTerms": "Object URL returned HTTP 403 in this environment. Do not assume open-access permission for a specific file. User import supported."
+    },
+    {
+      "id": "challenge-benchmark",
+      "source": "https://work.crowdplat.com/challenge/lunar-grounding-challenge",
+      "variant": "Challenge suited-astronaut model, not a named flight suit",
+      "page": "Description; design assumptions",
+      "origin": "Engineering brief",
+      "scale": "Not geometry",
+      "units": "F, V, A, kg, W, s",
+      "establishes": ["200 pF", "−100 kV suit and approximately +100 V lander", "0.2 mA target, 1.0 mA maximum at suit interface", "30 s worst-case discharge", "mass <20 kg", "lander power up to 40 W", "four EVAs over ten days"],
+      "unknown": ["Completion residual-voltage tolerance; supplied explicitly by demo designer"],
+      "usageTerms": "Linked and factual values summarized; no challenge imagery redistributed"
+    },
+    {
+      "id": "tribocharging",
+      "source": "https://ntrs.nasa.gov/citations/20120012578",
+      "download": "https://ntrs.nasa.gov/api/citations/20120012578/downloads/20120012578.pdf",
+      "variant": "Roving-object lunar polar equivalent-circuit model",
+      "page": "Introduction and Figure 1 discussion",
+      "origin": "Published model context",
+      "scale": "Not geometry",
+      "units": "SI solver inputs",
+      "establishes": ["Periodic step tribocharging and competing surface/plasma dissipation are modeled as current pathways"],
+      "unknown": ["Validated current law for this particular suit or dust state"],
+      "usageTerms": "Reference only. This application uses designer-prescribed currents; it does not claim to implement the paper's complete plasma model."
+    },
+    {
+      "id": "generic",
+      "source": "src/model.ts and src/Viewport.tsx",
+      "variant": "Generic engineering suit v1",
+      "origin": "Illustrative geometry",
+      "page": "Not applicable",
+      "scale": "Known local design scale, dimensions assumed",
+      "units": "m",
+      "establishes": ["Selectable local components, patches and physically distinct bolt instances"],
+      "unknown": ["Any flight-hardware equivalence"],
+      "usageTerms": "MIT, project-original"
+    }
+  ]
+}

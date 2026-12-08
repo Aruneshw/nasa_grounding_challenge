@@ -1,0 +1,14 @@
+{
+  "id": "emu",
+  "name": "Shuttle / ISS EMU",
+  "version": "1.0",
+  "variant": "Enhanced EMU · 2019 NASA fact sheet",
+  "environment": "Low Earth orbit EVA",
+  "capabilities": [
+    "reference record"
+  ],
+  "source": "https://www.nasa.gov/wp-content/uploads/2015/07/2019_07_ea_emu.pdf",
+  "description": "FS-2019-07-JSC-EA010 describes modular suit, life support and 4.3 psia pressure. No wrist contact network established.",
+  "terms": "Reference link only; no assets bundled",
+  "parts": []
+}

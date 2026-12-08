@@ -1,0 +1,1465 @@
+{
+ "url": "http://127.0.0.1:4173",
+ "at": "2026-12-02T15:33:56.288Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 1,
+   "filled": [
+    0.81
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 900,
+     "screens": 1,
+     "words": 670,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 2,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "chars": 21,
+     "lines": 1,
+     "size": 23,
+     "vw": 1.6,
+     "font": "Arial",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.2,
+     "top": 13,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "lines": 1,
+     "size": 23,
+     "font": "Arial"
+    },
+    "headings": [
+     {
+      "text": "◉",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 2.8,
+      "font": "Arial",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.02,
+      "top": 117,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 1,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Arial",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      23,
+      40
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Arial",
+      "size": 13,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.9
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 40,
+      "vw": 2.8,
+      "font": "Arial",
+      "text": "◉"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.17,
+     "smallText": 35
+    },
+    "eyebrows": [
+     {
+      "text": "Component inspector",
+      "above": "◉",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 54
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#171e24",
+     "bodyBgHsl": {
+      "h": 208,
+      "s": 0.22,
+      "l": 0.12
+     },
+     "dark": true,
+     "sectionBgs": [],
+     "textColors": [
+      {
+       "color": "#eef1f3",
+       "share": 0.58
+      },
+      {
+       "color": "#b8c2c9",
+       "share": 0.2
+      },
+      {
+       "color": "#b5c1c9",
+       "share": 0.05
+      },
+      {
+       "color": "#b7c4cc",
+       "share": 0.03
+      },
+      {
+       "color": "#435561",
+       "share": 0.02
+      }
+     ],
+     "button": {
+      "bg": "#29343e",
+      "hsl": {
+       "h": 209,
+       "s": 0.2,
+       "l": 0.2
+      },
+      "fg": "#eef1f3"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 37,
+     "inHero": 36,
+     "radius": 4,
+     "height": 29,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Save project",
+      "Settings",
+      "Apollo A7LB 3D + electrical model",
+      "Import GLB / glTF",
+      "Package evidence"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 18,
+     "hairlineSamples": [
+      "header 1440px",
+      "aside.sidebar 252px",
+      "h2 251px",
+      "nav 251px",
+      "h2 251px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 4,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 318
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.27
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 54,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 900,
+    "margins": {
+     "left": 10,
+     "right": 18
+    },
+    "sections": [
+     {
+      "sel": "main.workspace",
+      "tag": "main",
+      "top": 54,
+      "height": 478,
+      "words": 61,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 252,
+      "right": 304,
+      "textLeft": 267,
+      "textRight": 326,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.bottom",
+      "tag": "section",
+      "top": 532,
+      "height": 340,
+      "words": 99,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Parallel bearing paths",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 262,
+      "right": 10,
+      "textLeft": 268,
+      "textRight": 19,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Lunar Suit Charge Lab",
+      "size": 23,
+      "top": 13,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 1155,
+      "n": 5
+     },
+     {
+      "x": 18,
+      "n": 2
+     },
+     {
+      "x": 62,
+      "n": 1
+     },
+     {
+      "x": 268,
+      "n": 1
+     },
+     {
+      "x": 752,
+      "n": 1
+     },
+     {
+      "x": 1202,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 11,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.01,
+    "voidBox": {
+     "x": 960,
+     "y": 540,
+     "w": 180,
+     "h": 60
+    }
+   },
+   "app": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "dark": true,
+    "ground": "#171e24",
+    "sidebar": {
+     "w": 252,
+     "tag": "aside",
+     "links": 99,
+     "share": 0.18
+    },
+    "topbar": {
+     "h": 54
+    },
+    "canvas": {
+     "left": 12,
+     "right": 18
+    },
+    "hero": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "chars": 21,
+     "lines": 1,
+     "size": 23,
+     "vw": 1.6,
+     "font": "Arial",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.2,
+     "top": 13,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 3,
+     "firstScreen": 3,
+     "ragged": [
+      {
+       "diff": 340,
+       "top": 54
+      }
+     ],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 8,
+     "radii": [
+      [
+       0,
+       8
+      ]
+     ],
+     "heavyBorders": 1,
+     "borderSamples": [
+      "#57636d on #171e24 (2.73:1)"
+     ],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 1,
+     "kpiMax": 12
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.4,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      20,
+      23
+     ]
+    },
+    "title": {
+     "text": "Lunar Suit Charge Lab",
+     "size": 23,
+     "top": 13
+    },
+    "colourShare": 0.015
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 2,
+   "filled": [
+    0.93,
+    0.76
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 1750,
+     "screens": 1.7,
+     "words": 403,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 2,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "chars": 21,
+     "lines": 1,
+     "size": 19,
+     "vw": 2.5,
+     "font": "Arial",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.2,
+     "top": 14,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "lines": 1,
+     "size": 19,
+     "font": "Arial"
+    },
+    "headings": [
+     {
+      "text": "◉",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Arial",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.05,
+      "top": 642,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 1,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Arial",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      40
+     ],
+     "sizeCount": 9,
+     "notLoaded": [],
+     "body": {
+      "font": "Arial",
+      "size": 13,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.9
+     },
+     "measureChars": 55,
+     "max": {
+      "size": 40,
+      "vw": 5.2,
+      "font": "Arial",
+      "text": "◉"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.24,
+     "smallText": 27
+    },
+    "eyebrows": [
+     {
+      "text": "Component inspector",
+      "above": "◉",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 550
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#171e24",
+     "bodyBgHsl": {
+      "h": 208,
+      "s": 0.22,
+      "l": 0.12
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#1b242c",
+       "top": 550,
+       "hsl": {
+        "h": 208,
+        "s": 0.24,
+        "l": 0.14
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#eef1f3",
+       "share": 0.48
+      },
+      {
+       "color": "#b8c2c9",
+       "share": 0.25
+      },
+      {
+       "color": "#b5c1c9",
+       "share": 0.08
+      },
+      {
+       "color": "#435561",
+       "share": 0.03
+      },
+      {
+       "color": "#c9d1d6",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#29343e",
+      "hsl": {
+       "h": 209,
+       "s": 0.2,
+       "l": 0.2
+      },
+      "fg": "#eef1f3"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 32,
+     "inHero": 16,
+     "radius": 4,
+     "height": 29,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Save project",
+      "◫ Section",
+      "◇ Explode",
+      "╱ Measure",
+      "⌖ Pin surface"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 9,
+     "hairlineSamples": [
+      "header 768px",
+      "div.view-controls 768px",
+      "h2 768px",
+      "section.bottom 768px",
+      "div.bottom-tabs 768px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.4
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 50,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 1750,
+    "margins": {
+     "left": 16,
+     "right": 18
+    },
+    "sections": [
+     {
+      "sel": "main.workspace",
+      "tag": "main",
+      "top": 50,
+      "height": 500,
+      "words": 61,
+      "media": 1,
+      "middle": 4,
+      "heading": null,
+      "left": 16,
+      "right": 16,
+      "textLeft": 23,
+      "textRight": 26,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "aside.inspector",
+      "tag": "aside",
+      "top": 550,
+      "height": 465,
+      "words": 86,
+      "media": 0,
+      "middle": 31,
+      "heading": {
+       "text": "Bearing ball 03",
+       "size": 17,
+       "tag": "h3"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.bottom",
+      "tag": "section",
+      "top": 1015,
+      "height": 700,
+      "words": 125,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Parallel bearing paths",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 10,
+      "right": 10,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Lunar Suit Charge Lab",
+      "size": 19,
+      "top": 14,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 18,
+      "n": 5
+     },
+     {
+      "x": 392,
+      "n": 2
+     },
+     {
+      "x": 65,
+      "n": 1
+     },
+     {
+      "x": 80,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 9,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "dark": true,
+    "ground": "#171e24",
+    "sidebar": null,
+    "topbar": {
+     "h": 50
+    },
+    "canvas": {
+     "left": 16,
+     "right": 16
+    },
+    "hero": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "chars": 21,
+     "lines": 1,
+     "size": 19,
+     "vw": 2.5,
+     "font": "Arial",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.2,
+     "top": 14,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 0,
+     "firstScreen": 0,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 0,
+     "radii": [],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 1,
+     "kpiMax": 12
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.41,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19
+     ]
+    },
+    "title": {
+     "text": "Lunar Suit Charge Lab",
+     "size": 19,
+     "top": 14
+    },
+    "colourShare": 0.002
+   },
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 3,
+   "filled": [
+    0.94,
+    0.87,
+    0.82
+   ],
+   "motion": {
+    "elements": 0,
+    "css": 0,
+    "transitions": 0,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 1841,
+     "screens": 2.2,
+     "words": 403,
+     "img": 0,
+     "video": 0,
+     "canvas": 1,
+     "svg": 2,
+     "sections": 5,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "chars": 21,
+     "lines": 1,
+     "size": 17,
+     "vw": 4.4,
+     "font": "Arial",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.2,
+     "top": 15,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "h1": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "lines": 1,
+     "size": 17,
+     "font": "Arial"
+    },
+    "headings": [
+     {
+      "text": "◉",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Arial",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.09,
+      "top": 641,
+      "tag": "span",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 1,
+     "maxLines": 1,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": null,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Arial",
+       "share": 1,
+       "mono": false
+      }
+     ],
+     "familyCount": 1,
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      40
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Arial",
+      "size": 13,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.9
+     },
+     "measureChars": 54,
+     "max": {
+      "size": 40,
+      "vw": 10.3,
+      "font": "Arial",
+      "text": "◉"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.24,
+     "smallText": 27
+    },
+    "eyebrows": [
+     {
+      "text": "Component inspector",
+      "above": "◉",
+      "upper": false,
+      "tracked": false,
+      "mono": false,
+      "pill": false,
+      "size": 15,
+      "top": 578
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#171e24",
+     "bodyBgHsl": {
+      "h": 208,
+      "s": 0.22,
+      "l": 0.12
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#1b242c",
+       "top": 578,
+       "hsl": {
+        "h": 208,
+        "s": 0.24,
+        "l": 0.14
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#eef1f3",
+       "share": 0.48
+      },
+      {
+       "color": "#b8c2c9",
+       "share": 0.25
+      },
+      {
+       "color": "#b5c1c9",
+       "share": 0.08
+      },
+      {
+       "color": "#435561",
+       "share": 0.03
+      },
+      {
+       "color": "#c9d1d6",
+       "share": 0.03
+      }
+     ],
+     "button": {
+      "bg": "#29343e",
+      "hsl": {
+       "h": 209,
+       "s": 0.2,
+       "l": 0.2
+      },
+      "fg": "#eef1f3"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 30,
+     "inHero": 4,
+     "radius": 4,
+     "height": 41,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Save project",
+      "╱ Measure",
+      "⌖ Pin surface",
+      "Reset view"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 9,
+     "hairlineSamples": [
+      "header 390px",
+      "div.view-controls 390px",
+      "h2 390px",
+      "section.bottom 390px",
+      "div.bottom-tabs 390px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 1,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [
+     {
+      "type": "canvas",
+      "ratio": 0.41
+     }
+    ],
+    "nav": {
+     "links": 0,
+     "fixed": false,
+     "height": 88,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": []
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 1841,
+    "margins": {
+     "left": 16,
+     "right": 18
+    },
+    "sections": [
+     {
+      "sel": "main.workspace",
+      "tag": "main",
+      "top": 88,
+      "height": 490,
+      "words": 61,
+      "media": 1,
+      "middle": 0,
+      "heading": null,
+      "left": 16,
+      "right": 23,
+      "textLeft": 22,
+      "textRight": 23,
+      "fullBleed": true,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "aside.inspector",
+      "tag": "aside",
+      "top": 578,
+      "height": 465,
+      "words": 64,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Bearing ball 03",
+       "size": 17,
+       "tag": "h3"
+      },
+      "left": 18,
+      "right": 18,
+      "textLeft": 18,
+      "textRight": 18,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.bottom",
+      "tag": "section",
+      "top": 1043,
+      "height": 763,
+      "words": 125,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Parallel bearing paths",
+       "size": 15,
+       "tag": "h2"
+      },
+      "left": 10,
+      "right": 10,
+      "textLeft": 16,
+      "textRight": 16,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Lunar Suit Charge Lab",
+      "size": 17,
+      "top": 15,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 18,
+      "n": 7
+     },
+     {
+      "x": 65,
+      "n": 1
+     },
+     {
+      "x": 80,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 9,
+    "bodySize": 13,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "dark": true,
+    "ground": "#171e24",
+    "sidebar": null,
+    "topbar": {
+     "h": 88
+    },
+    "canvas": {
+     "left": 16,
+     "right": 16
+    },
+    "hero": {
+     "text": "Lunar Suit Charge Lab",
+     "words": 4,
+     "chars": 21,
+     "lines": 1,
+     "size": 17,
+     "vw": 4.4,
+     "font": "Arial",
+     "weight": 700,
+     "tracking": 0,
+     "leading": 1.2,
+     "top": 15,
+     "tag": "h1",
+     "kind": "heading",
+     "align": "left",
+     "position": "left"
+    },
+    "charts": 2,
+    "layout": {
+     "panels": 0,
+     "firstScreen": 0,
+     "ragged": [],
+     "voids": []
+    },
+    "tiles": 0,
+    "panels": {
+     "count": 0,
+     "radii": [],
+     "heavyBorders": 0,
+     "borderSamples": [],
+     "heavyShadows": 0,
+     "softShadows": 0,
+     "shadowSamples": [],
+     "glass": 0
+    },
+    "chips": {
+     "count": 0,
+     "hues": 0,
+     "samples": []
+    },
+    "numbers": {
+     "cells": 0,
+     "leftAligned": 0,
+     "figures": 1,
+     "tabularShare": 1,
+     "kpiMax": 12
+    },
+    "rows": null,
+    "chartHues": 0,
+    "placeholders": [],
+    "type": {
+     "under13": 0.41,
+     "tiny": 0,
+     "tinySamples": [],
+     "sizes": [
+      11,
+      12,
+      13,
+      14,
+      15,
+      17
+     ]
+    },
+    "title": {
+     "text": "Lunar Suit Charge Lab",
+     "size": 17,
+     "top": 15
+    },
+    "colourShare": 0.003
+   },
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "ragged-row",
+   "width": 1440,
+   "message": "1 pair(s) of cards in one row end at different heights (by 340px).",
+   "fix": "Cards that share a row share a bottom edge: balance them by their content (the same number of rows, a block of similar height beside it), or stack them. In testing, ragged rows were marked down every time."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/media/aruneshwaran/ssd/nasa/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/media/aruneshwaran/ssd/nasa/.taste-skill/inspect/desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/media/aruneshwaran/ssd/nasa/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/media/aruneshwaran/ssd/nasa/.taste-skill/inspect/tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/media/aruneshwaran/ssd/nasa/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/media/aruneshwaran/ssd/nasa/.taste-skill/inspect/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

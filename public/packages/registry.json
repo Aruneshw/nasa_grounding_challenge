@@ -1,0 +1,83 @@
+[
+  {
+    "id": "generic",
+    "name": "Generic lunar EVA",
+    "version": "1.0",
+    "variant": "Editable engineering demonstrator",
+    "environment": "Lunar south pole, prescribed currents",
+    "capabilities": [
+      "exterior available",
+      "runnable electrical model"
+    ],
+    "source": "Local procedural geometry",
+    "description": "Illustrative full suit and two independent fastener instances. No flight-hardware attribution.",
+    "terms": "Project-original geometry; MIT"
+  },
+  {
+    "id": "a7l",
+    "name": "Apollo A7L",
+    "version": "1.0",
+    "variant": "Apollo 11 · Neil Armstrong · A19730040000",
+    "environment": "Lunar surface",
+    "capabilities": [
+      "reference record"
+    ],
+    "source": "https://access.si.edu/object/nasm_A19730040000",
+    "description": "Smithsonian exterior scan reference. Source access returned 403 during research. Asset and redistribution terms not verified; user import supported. Exterior shape cannot establish buried parts or electrical continuity.",
+    "terms": "Unknown for this asset; not bundled"
+  },
+  {
+    "id": "a7lb",
+    "name": "Apollo A7LB",
+    "version": "1.0",
+    "variant": "Apollo 16 LMP Charles Duke EV wrist study; handedness not established",
+    "environment": "Lunar EVA; engineering carrier is generic",
+    "capabilities": [
+      "reference record",
+      "documented subassembly available",
+      "runnable electrical model"
+    ],
+    "source": "https://ntrs.nasa.gov/citations/20090015239",
+    "description": "JSC-17651, Fig. 27 (printed p.29), Fig. 30 (p.33), pp.31–34. Documented architecture, illustrative dimensions/count. Left placement is a local modeling choice. Electrical network is an assumed sensitivity model, not as-built flight data.",
+    "terms": "NTRS: Public Use Permitted. Source images not redistributed; procedural reconstruction is project-original."
+  },
+  {
+    "id": "emu",
+    "name": "Shuttle / ISS EMU",
+    "version": "1.0",
+    "variant": "Enhanced EMU · 2019 NASA fact sheet",
+    "environment": "Low Earth orbit EVA",
+    "capabilities": [
+      "reference record"
+    ],
+    "source": "https://www.nasa.gov/wp-content/uploads/2015/07/2019_07_ea_emu.pdf",
+    "description": "FS-2019-07-JSC-EA010 describes modular suit, life support and 4.3 psia pressure. No wrist contact network established.",
+    "terms": "Reference link only; no assets bundled"
+  },
+  {
+    "id": "xemu",
+    "name": "xEMU",
+    "version": "1.0",
+    "variant": "Design Verification Test · Suit 2 / SxEMU, 2024",
+    "environment": "Ground thermal-vacuum lunar simulation",
+    "capabilities": [
+      "reference record"
+    ],
+    "source": "https://ntrs.nasa.gov/citations/20240000686",
+    "description": "ICES-2024-75: integrated development test articles and Chamber B testing, not a flown lunar suit. No detailed wrist assembly bundled.",
+    "terms": "Reference link only; no assets bundled"
+  },
+  {
+    "id": "orlan",
+    "name": "Orlan-MKS",
+    "version": "1.0",
+    "variant": "ISS MKS generation; serial number unspecified",
+    "environment": "Low Earth orbit EVA",
+    "capabilities": [
+      "reference record"
+    ],
+    "source": "https://humans-in-space.jaxa.jp/glossary/detail/000166.html",
+    "description": "JAXA distinguishes MKS from MK: automatic thermal/humidity control and material improvements. MK specifications are not silently assigned to MKS. Detailed electrical properties unknown.",
+    "terms": "JAXA page; reference only, no imagery redistributed"
+  }
+]

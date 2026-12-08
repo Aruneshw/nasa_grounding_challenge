@@ -1,0 +1,14 @@
+{
+  "id": "orlan",
+  "name": "Orlan-MKS",
+  "version": "1.0",
+  "variant": "ISS MKS generation; serial number unspecified",
+  "environment": "Low Earth orbit EVA",
+  "capabilities": [
+    "reference record"
+  ],
+  "source": "https://humans-in-space.jaxa.jp/glossary/detail/000166.html",
+  "description": "JAXA distinguishes MKS from MK: automatic thermal/humidity control and material improvements. MK specifications are not silently assigned to MKS. Detailed electrical properties unknown.",
+  "terms": "JAXA page; reference only, no imagery redistributed",
+  "parts": []
+}

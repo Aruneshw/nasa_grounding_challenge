@@ -1,0 +1,967 @@
+{
+  "id": "a7lb",
+  "name": "Apollo A7LB",
+  "version": "1.0",
+  "variant": "Apollo 16 LMP Charles Duke EV wrist study; handedness not established",
+  "environment": "Lunar EVA; engineering carrier is generic",
+  "capabilities": [
+    "reference record",
+    "documented subassembly available",
+    "runnable electrical model"
+  ],
+  "source": "https://ntrs.nasa.gov/citations/20090015239",
+  "description": "JSC-17651, Fig. 27 (printed p.29), Fig. 30 (p.33), pp.31–34. Documented architecture, illustrative dimensions/count. Left placement is a local modeling choice. Electrical network is an assumed sensitivity model, not as-built flight data.",
+  "terms": "NTRS: Public Use Permitted. Source images not redistributed; procedural reconstruction is project-original.",
+  "parts": [
+    {
+      "id": "suit",
+      "definition": "suit",
+      "name": "Apollo A7LB study carrier",
+      "position": [
+        0,
+        0,
+        0
+      ],
+      "kind": "assembly",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "torso",
+      "definition": "torso",
+      "name": "Pressure suit",
+      "parent": "suit",
+      "position": [
+        0,
+        1.23,
+        0
+      ],
+      "shape": "body",
+      "size": [
+        0.48,
+        0.62,
+        0.3
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "helmet",
+      "definition": "helmet",
+      "name": "Helmet / visor",
+      "parent": "suit",
+      "position": [
+        0,
+        1.79,
+        0
+      ],
+      "shape": "helmet",
+      "size": [
+        0.26,
+        0.27,
+        0.24
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "backpack",
+      "definition": "backpack",
+      "name": "Life-support backpack",
+      "parent": "suit",
+      "position": [
+        0,
+        1.32,
+        -0.28
+      ],
+      "shape": "box",
+      "size": [
+        0.48,
+        0.64,
+        0.24
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "left-arm",
+      "definition": "left-arm",
+      "name": "Left arm",
+      "parent": "suit",
+      "position": [
+        0.36,
+        1.22,
+        0
+      ],
+      "shape": "limb",
+      "size": [
+        0.12,
+        0.56,
+        0.12
+      ],
+      "node": "cuff",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "left-leg",
+      "definition": "left-leg",
+      "name": "Left leg",
+      "parent": "suit",
+      "position": [
+        0.17279999999999998,
+        0.55,
+        0
+      ],
+      "shape": "limb",
+      "size": [
+        0.14,
+        0.66,
+        0.14
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "left-boot",
+      "definition": "left-boot",
+      "name": "Left boot",
+      "parent": "suit",
+      "position": [
+        0.17279999999999998,
+        0.16,
+        0.08
+      ],
+      "shape": "boot",
+      "size": [
+        0.27,
+        0.24,
+        0.43
+      ],
+      "node": "boot",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "heel",
+      "definition": "heel",
+      "name": "Boot heel patch",
+      "parent": "left-boot",
+      "position": [
+        0.17,
+        0.13,
+        -0.11
+      ],
+      "shape": "patch",
+      "size": [
+        0.07,
+        0.04,
+        0.03
+      ],
+      "node": "boot",
+      "kind": "patch",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "right-arm",
+      "definition": "right-arm",
+      "name": "Right arm",
+      "parent": "suit",
+      "position": [
+        -0.36,
+        1.22,
+        0
+      ],
+      "shape": "limb",
+      "size": [
+        0.12,
+        0.56,
+        0.12
+      ],
+      "node": "cuff",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "right-leg",
+      "definition": "right-leg",
+      "name": "Right leg",
+      "parent": "suit",
+      "position": [
+        -0.17279999999999998,
+        0.55,
+        0
+      ],
+      "shape": "limb",
+      "size": [
+        0.14,
+        0.66,
+        0.14
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "right-boot",
+      "definition": "right-boot",
+      "name": "Right boot",
+      "parent": "suit",
+      "position": [
+        -0.17279999999999998,
+        0.16,
+        0.08
+      ],
+      "shape": "boot",
+      "size": [
+        0.27,
+        0.24,
+        0.43
+      ],
+      "node": "boot",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "left-glove",
+      "definition": "left-glove",
+      "name": "Left EVA glove",
+      "parent": "suit",
+      "position": [
+        0.4,
+        0.83,
+        0.02
+      ],
+      "node": "glove",
+      "kind": "assembly",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "glove",
+      "definition": "glove",
+      "name": "Glove assembly",
+      "parent": "left-glove",
+      "position": [
+        0.41,
+        0.77,
+        0.02
+      ],
+      "shape": "glove",
+      "size": [
+        0.11,
+        0.19,
+        0.07
+      ],
+      "node": "glove",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "tip",
+      "definition": "tip",
+      "name": "Glove fingertip patch",
+      "parent": "glove",
+      "position": [
+        0.44,
+        0.62,
+        0.05
+      ],
+      "shape": "patch",
+      "size": [
+        0.035,
+        0.045,
+        0.03
+      ],
+      "node": "tip",
+      "kind": "patch",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "wrist",
+      "definition": "wrist",
+      "name": "Wrist disconnect",
+      "parent": "left-glove",
+      "position": [
+        0.4,
+        0.94,
+        0
+      ],
+      "node": "cuff",
+      "kind": "assembly",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.27, p.29",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "cuff",
+      "definition": "cuff",
+      "name": "Fabric glove cuff",
+      "parent": "wrist",
+      "position": [
+        0.4,
+        0.9,
+        0
+      ],
+      "shape": "ring",
+      "size": [
+        0.078,
+        0.014,
+        0.05
+      ],
+      "node": "cuff",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    },
+    {
+      "id": "bearing",
+      "definition": "bearing",
+      "name": "Rotation bearing",
+      "parent": "wrist",
+      "position": [
+        0.4,
+        0.96,
+        0
+      ],
+      "kind": "assembly",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30, p.33",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "inner",
+      "definition": "inner",
+      "name": "Inner race",
+      "parent": "bearing",
+      "position": [
+        0.4,
+        0.95,
+        0
+      ],
+      "shape": "ring",
+      "size": [
+        0.068,
+        0.009,
+        0.02
+      ],
+      "node": "glove",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "outer",
+      "definition": "outer",
+      "name": "Outer race",
+      "parent": "bearing",
+      "position": [
+        0.4,
+        0.97,
+        0
+      ],
+      "shape": "ring",
+      "size": [
+        0.09,
+        0.009,
+        0.025
+      ],
+      "node": "cuff",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-01",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 01",
+      "parent": "bearing",
+      "position": [
+        0.47900000000000004,
+        0.96,
+        0
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-01",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-01",
+      "definition": "spacer-01",
+      "name": "Teflon spacer 01",
+      "parent": "bearing",
+      "position": [
+        0.4763448082726266,
+        0.96,
+        0.020309363599480254
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-02",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 02",
+      "parent": "bearing",
+      "position": [
+        0.46841600689897067,
+        0.96,
+        0.03949999999999999
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-02",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-02",
+      "definition": "spacer-02",
+      "name": "Teflon spacer 02",
+      "parent": "bearing",
+      "position": [
+        0.45596186161140684,
+        0.96,
+        0.05576082894815814
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-03",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 03",
+      "parent": "bearing",
+      "position": [
+        0.4395,
+        0.96,
+        0.06841600689897065
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-03",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-03",
+      "definition": "spacer-03",
+      "name": "Teflon spacer 03",
+      "parent": "bearing",
+      "position": [
+        0.42058397932446845,
+        0.96,
+        0.07627122521088708
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-04",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 04",
+      "parent": "bearing",
+      "position": [
+        0.4,
+        0.96,
+        0.079
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-04",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-04",
+      "definition": "spacer-04",
+      "name": "Teflon spacer 04",
+      "parent": "bearing",
+      "position": [
+        0.37969063640051975,
+        0.96,
+        0.07634480827262655
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-05",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 05",
+      "parent": "bearing",
+      "position": [
+        0.36050000000000004,
+        0.96,
+        0.06841600689897066
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-05",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-05",
+      "definition": "spacer-05",
+      "name": "Teflon spacer 05",
+      "parent": "bearing",
+      "position": [
+        0.3442391710518419,
+        0.96,
+        0.05596186161140683
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-06",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 06",
+      "parent": "bearing",
+      "position": [
+        0.3315839931010294,
+        0.96,
+        0.03949999999999999
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-06",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-06",
+      "definition": "spacer-06",
+      "name": "Teflon spacer 06",
+      "parent": "bearing",
+      "position": [
+        0.32372877478911294,
+        0.96,
+        0.020583979324468385
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-07",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 07",
+      "parent": "bearing",
+      "position": [
+        0.321,
+        0.96,
+        9.67470971326409e-18
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-07",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-07",
+      "definition": "spacer-07",
+      "name": "Teflon spacer 07",
+      "parent": "bearing",
+      "position": [
+        0.32365519172737345,
+        0.96,
+        -0.02030936359948023
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-08",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 08",
+      "parent": "bearing",
+      "position": [
+        0.3315839931010294,
+        0.96,
+        -0.03950000000000001
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-08",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-08",
+      "definition": "spacer-08",
+      "name": "Teflon spacer 08",
+      "parent": "bearing",
+      "position": [
+        0.3440381383885932,
+        0.96,
+        -0.05576082894815814
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-09",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 09",
+      "parent": "bearing",
+      "position": [
+        0.3605,
+        0.96,
+        -0.06841600689897064
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-09",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-09",
+      "definition": "spacer-09",
+      "name": "Teflon spacer 09",
+      "parent": "bearing",
+      "position": [
+        0.37941602067553154,
+        0.96,
+        -0.07627122521088707
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-10",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 10",
+      "parent": "bearing",
+      "position": [
+        0.4,
+        0.96,
+        -0.079
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-10",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-10",
+      "definition": "spacer-10",
+      "name": "Teflon spacer 10",
+      "parent": "bearing",
+      "position": [
+        0.42030936359948023,
+        0.96,
+        -0.07634480827262656
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-11",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 11",
+      "parent": "bearing",
+      "position": [
+        0.4395,
+        0.96,
+        -0.06841600689897065
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-11",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-11",
+      "definition": "spacer-11",
+      "name": "Teflon spacer 11",
+      "parent": "bearing",
+      "position": [
+        0.45576082894815817,
+        0.96,
+        -0.055961861611406837
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "ball-12",
+      "definition": "bearing-ball",
+      "name": "Bearing ball 12",
+      "parent": "bearing",
+      "position": [
+        0.46841600689897067,
+        0.96,
+        -0.039500000000000035
+      ],
+      "shape": "sphere",
+      "size": [
+        0.008,
+        0.008,
+        0.008
+      ],
+      "node": "ball-12",
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · Fig.30 pp.32–34. Balls and Teflon spacers documented. Twelve is an illustrative count, not measured flight hardware.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "spacer-12",
+      "definition": "spacer-12",
+      "name": "Teflon spacer 12",
+      "parent": "bearing",
+      "position": [
+        0.4762712252108871,
+        0.96,
+        -0.020583979324468465
+      ],
+      "shape": "box",
+      "size": [
+        0.009,
+        0.012,
+        0.009
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · p.32: Teflon spacers removed during disassembly. Dimensions unknown.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "seal",
+      "definition": "seal",
+      "name": "Pressure seal",
+      "parent": "wrist",
+      "position": [
+        0.4,
+        1,
+        0
+      ],
+      "shape": "ring",
+      "size": [
+        0.087,
+        0.006,
+        0.012
+      ],
+      "kind": "part",
+      "source": "https://ntrs.nasa.gov/citations/20090015239 · pp.31,33: interleaved O-ring seals. Geometry illustrative.",
+      "origin": "Drawing-based reconstruction; arrangement illustrative",
+      "knownScale": false
+    },
+    {
+      "id": "right-glove",
+      "definition": "right-glove",
+      "name": "Right glove",
+      "parent": "suit",
+      "position": [
+        -0.4,
+        0.77,
+        0.02
+      ],
+      "shape": "glove",
+      "size": [
+        0.11,
+        0.19,
+        0.07
+      ],
+      "node": "torso",
+      "kind": "part",
+      "source": "Illustrative geometry; dimensions assumed in metres",
+      "origin": "Illustrative geometry",
+      "knownScale": false
+    }
+  ]
+}
